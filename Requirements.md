@@ -1,5 +1,3 @@
-### Reqirements
-
 This page is about the requirements of this project.
 
 Because Github's current markdown implementation does not support nested enumerated list, the require document will be maintained in a google document. This document is publicly seen. 
