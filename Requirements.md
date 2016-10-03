@@ -1,6 +1,6 @@
 This page is about the requirements of this project.
 
-Because Github's current markdown implementation does not support [nested enumerated lists][1], the require document will be maintained in a google document. This document is publicly seen. 
+Because Github's current markdown implementation does not properly render [nested enumerated lists][1], the require document will be maintained in a google document. This document is publicly seen. 
 
 https://docs.google.com/document/d/1JM05Z4752BKu_EsHfXURPDfS_2sqV1slaiLKKQlkuWk/edit?usp=sharing
 
