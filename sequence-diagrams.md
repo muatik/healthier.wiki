@@ -4,6 +4,9 @@ Dashboard->RESTful System: ask for matching food names
 RESTful System->USDA API: query food names
 USDA API-->RESTful System: matching food names
 RESTful System-->RESTful System: format the result
+RESTful System->DB: fetch user's past consumptions\n matching the query
+DB-->RESTful System: user's matching past consumptions
+RESTful System-->RESTful System: merge the two result
 RESTful System-->Dashboard: matching food names
 Dashboard-->User: shows a suggestion list
 
