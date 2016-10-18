@@ -15,3 +15,15 @@ USDA API-->RESTful System: full report of associated food
 RESTful System-->RESTful System: extract measures
 RESTful System-->Dashboard: possible measures
 Dashboard-->User: update measure selection form
+
+
+title A user is adding his/her consumption
+User->Dashboard: submit consumption form
+Dashboard->RESTful System: post fomr data
+RESTful System->USDA API: get full report by ndbno
+USDA API-->RESTful System: full report of associated food
+RESTful System-->RESTful System: calculate nutrients
+RESTful System->Database: save consumption activity
+RESTful System->Database: save nutrients
+RESTful System-->Dashboard: consumption activity record
+Dashboard-->User: shows the activty in the list
