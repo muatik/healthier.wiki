@@ -19,11 +19,21 @@ Dashboard-->User: update measure selection form
 
 title A user is adding his/her consumption
 User->Dashboard: submit consumption form
-Dashboard->RESTful System: post fomr data
+Dashboard->RESTful System: post form data
 RESTful System->USDA API: get full report by ndbno
 USDA API-->RESTful System: full report of associated food
-RESTful System-->RESTful System: calculate nutrients
-RESTful System->Database: save consumption activity
-RESTful System->Database: save nutrients
-RESTful System-->Dashboard: consumption activity record
-Dashboard-->User: shows the activty in the list
+RESTful System-->RESTful System: calculate intake nutrients
+RESTful System->Database: save consumption as an entry
+RESTful System->Database: save intake nutrients
+RESTful System-->Dashboard: consumption entry record
+Dashboard-->User: display the consumption \nin the entry list
+
+
+title A user is adding his/her activity
+User->Dashboard: submit activity form
+Dashboard->RESTful System: post form data
+RESTful System-->RESTful System: calculate energy burnt
+RESTful System->Database: save activity as an entry
+RESTful System->Database: save outtake nutrients
+RESTful System-->Dashboard: activty entry record
+Dashboard-->User: display the activty \nin the entry list
