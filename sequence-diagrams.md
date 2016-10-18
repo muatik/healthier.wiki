@@ -1,3 +1,4 @@
+```
 title A user is adding his/her consumption
 User->Dashboard: typing food name
 Dashboard->RESTful System: ask for matching food names
@@ -28,6 +29,14 @@ RESTful System->Database: save intake nutrients
 RESTful System-->Dashboard: consumption entry record
 Dashboard-->User: display the consumption \nin the entry list
 
+title A user is typing an activity name
+User->Dashboard: typing activity name
+Dashboard->RESTful System: ask for matching activity names
+RESTful System->ActivityDB: query activity names
+ActivityDB-->RESTful System: matching activity names
+RESTful System-->RESTful System: format the result
+RESTful System-->Dashboard: matching activity names
+Dashboard-->User: display a suggestion list
 
 title A user is adding his/her activity
 User->Dashboard: submit activity form
@@ -37,3 +46,4 @@ RESTful System->Database: save activity as an entry
 RESTful System->Database: save outtake nutrients
 RESTful System-->Dashboard: activty entry record
 Dashboard-->User: display the activty \nin the entry list
+```
