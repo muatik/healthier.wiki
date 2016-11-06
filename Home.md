@@ -2,6 +2,19 @@ Welcome to the Swe573HW2016F wiki!
 
 This is the main wiki page of this project.
 
+# Requirements
+
+Because Github's current markdown implementation does not properly render [nested enumerated lists][1], the require document will be maintained in a google document. This document is publicly seen. 
+
+https://docs.google.com/document/d/1JM05Z4752BKu_EsHfXURPDfS_2sqV1slaiLKKQlkuWk/edit?usp=sharing
+
+Considering the difficulties of managing an open source material on Google Docs, the document will not be editable. Please report your change requests related to requirements in Github's issue system.
+
+Do not forget to specify its enumerated number when mentioning a requirement in a code comment or in an issue.
+
+[1]: https://github.com/github/markup/issues/210
+
+
 # Time management
 
 To make time management for this project, Toggl (https://toggl.com) and Google Doc Spreadsheet are used. 
@@ -17,18 +30,6 @@ Time management should be done by following the steps listed below.
 5. when you are done, stop toggle's time tracker and enter how many minutes it took into the spreadsheet document.
 
 Time management document: https://docs.google.com/spreadsheets/d/1V-75rL2bIphA4to8VxLWuuvMDwfuOm2EYSsEGD4TQfU/edit?usp=sharing
-
-# Requirements
-
-Because Github's current markdown implementation does not properly render [nested enumerated lists][1], the require document will be maintained in a google document. This document is publicly seen. 
-
-https://docs.google.com/document/d/1JM05Z4752BKu_EsHfXURPDfS_2sqV1slaiLKKQlkuWk/edit?usp=sharing
-
-Considering the difficulties of managing an open source material on Google Docs, the document will not be editable. Please report your change requests related to requirements in Github's issue system.
-
-Do not forget to specify its enumerated number when mentioning a requirement in a code comment or in an issue.
-
-[1]: https://github.com/github/markup/issues/210
 
 
 # Mockups
