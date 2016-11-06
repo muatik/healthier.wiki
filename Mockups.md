@@ -1,4 +1,4 @@
-User interface mockups can be viewed at the following link:
+In order to view user interface mockups interactively please follow the link below:
 https://muatik.mybalsamiq.com/projects/healthcare/prototype/main?key=a1115c95e21ebdb8601f5a0bf739661db2707b09
 
 ![a](https://raw.githubusercontent.com/muatik/Swe573HW2016F/master/docs/mockups/main.png)
