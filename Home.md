@@ -62,3 +62,21 @@ Time management should be done by following the steps listed below.
 **Docker** as the deployment environment
 
 **Travis.CI** as the continuous integration and unit-test service
+
+
+
+# Contributing
+
+Contributions are welcome!
+
+Review the [Contributing Guidelines](https://github.com/muatik/Swe573HW2016F/wiki/Development) for details on how to:
+
+* Submit issues
+* Add solutions to existing challenges
+* Add new challenges
+
+#  Authors
+* [Musafa Atik](https://www.github.com/muatik)
+
+## License
+MIT
