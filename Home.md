@@ -38,3 +38,27 @@ Time management should be done by following the steps listed below.
 # Sequence diagrams
 
 [Sequence diagrams](sequence diagrams)
+
+# Tools & Technologies 
+
+**Python** as the primary programming language
+
+**Django** as MVC web application framework
+
+**MySQL** as the primary database management system
+
+**Ubuntu** as an operating system for development environment
+
+**Apache HTTP Server** as a HTTP server
+
+**PyCharm** as a Python code IDE
+
+**Sublime** as HTML, Javascript, and CSS editor
+
+**Bootstrap** as HTML template with Jquery and other helper plugins
+
+**Postman** as a RESTful API browser
+
+**Docker** as the deployment environment
+
+**Travis.CI** as the continuous integration and unit-test service
