@@ -3,18 +3,19 @@ In this wiki page, you can find sequence diagrams which show interactions betwee
 
 ```
 title A user is typing
-User->Dashboard: typing food name
-Dashboard->RESTful API: ask for matching food names
-RESTful API->USDA API: query food names
-USDA API-->RESTful API: matching food names
-RESTful API-->RESTful API: format the result
-RESTful API->DB: fetch user's past consumptions\n matching the query
-DB-->RESTful API: user's matching past consumptions
-RESTful API->DB: fetch user's menus
-DB-->RESTful API: user's matching menus
-RESTful API-->RESTful API: merge the three results
-RESTful API-->Dashboard: matching names
-Dashboard-->User: shows a suggestion list 
+Dashboard->RESTful API: GET /api/foods/?q=keyword\nask for matching food names
+RESTful API->SuggestionView: view.get(request)
+SuggestionView->SuggestionView: keyword = request.params["q"]
+SuggestionView->USDA API: fcd.find(keyword)
+USDA API-->SuggestionView: foods = [matching food names]
+SuggestionView->EntryModel: objects.all(user=request.user)\fetch user's past consumptions\n matching the query
+EntryModel-->SuggestionView: history = [food consumptions]
+
+SuggestionView->Recipes: objects.all(user=request.user)\get history of user
+Recipes-->SuggestionView: recipes = [food consumptions]
+
+SuggestionView-->SuggestionView: result = [recipes + history + foods] \n merge the three results
+RESTful API-->Dashboard: HTTPResponse(result)
 ```
 
 ![GET_food_suggestions](https://raw.githubusercontent.com/muatik/Swe573HW2016F/master/docs/sequence_diagrams/GET_food_suggestion.png)
