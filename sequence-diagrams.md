@@ -91,3 +91,20 @@ Dashboard-->User: show entries to user
 ```
 
 ![GET_entries](https://raw.githubusercontent.com/muatik/Swe573HW2016F/master/docs/sequence_diagrams/GET_entries.png)
+
+
+```
+title A user is updating his or her weight
+Dashboard->RESTful API: HTTP POST /api/weights/\n{date: "2016-01-12", weight: 73.2}
+RESTful API->UserWeightView: view.create(request)
+
+UserWeightView->UserWeightView: date = request.POST["date"]
+UserWeightView->UserWeightView: weight = request.POST["weight"]
+UserWeightView->UserWeightView: user = request.user
+UserWeightView->UserWeightModel: model.create(user, date, weight)
+UserWeightModel-->UserWeightView: record = model instance
+
+UserWeightView-->RESTful API: response
+RESTful API-->Dashboard: HTTPResponse(record)
+```
+@TODO add image view
